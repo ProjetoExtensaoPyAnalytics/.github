@@ -16,9 +16,10 @@ No ano de 2024, o grupo de estudos passou a ser um curso intensivo, preparando o
 
 ## Histórico
 
-- **2022**: Criação do projeto como grupo de estudos.
-- **2023**: Expansão para incluir ações de Extensão nas escolas.
-- **2024**: Transformação do grupo de estudos em curso intensivo e criação de dois seguimentos de extensão.
+- **2022**: Criação do projeto como grupo de estudos e desenvolvimento de treinamentos.
+- **2023**: Expansão para incluir ações de extensão nas escolas.
+- **2024**: Organização do projeto em dois segmentos: letramento em dados e desenvolvimento de visualizações com dados públicos.
+- **2026**: Retomado do projeto mantendo os dois segmentos: letramento em dados e desenvolvimento de visualizações com dados públicos.
 
 ## Contato
 
