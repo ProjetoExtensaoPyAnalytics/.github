@@ -17,7 +17,7 @@ No ano de 2024, o grupo de estudos passou a ser um curso intensivo, preparando o
 ## Histórico
 
 - **2022**: Criação do projeto como grupo de estudos e desenvolvimento de treinamentos.
-- **2023**: Expansão para incluir ações de extensão nas escolas.
+- **[2023](https://github.com/ProjetoExtensaoPyAnalytics/.github/blob/main/historico/2024.md#o-piloto-de-2023)**: Expansão para incluir ações de extensão nas escolas.
 - **[2024](https://github.com/ProjetoExtensaoPyAnalytics/.github/blob/main/historico/2024.md)**: Organização do projeto em dois segmentos: letramento em dados e desenvolvimento de visualizações com dados públicos.
 - **[2026](https://github.com/ProjetoExtensaoPyAnalytics/.github/blob/main/historico/2026.md)**: Retomada do projeto mantendo os dois segmentos: letramento em dados e desenvolvimento de visualizações com dados públicos.
 
