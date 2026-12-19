@@ -23,5 +23,6 @@ No ano de 2024, o grupo de estudos passou a ser um curso intensivo, preparando o
 
 ## Contato
 
-Para mais informações, entre em contato com a coordenação do projeto.
+Para mais informações, entre em contato com a coordenação do projeto:
+
 andrea.bordin@ufsc.br
